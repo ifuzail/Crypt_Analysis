@@ -1,0 +1,8 @@
+pandas
+numpy
+notebook
+scipy
+pycryptodome
+neo4j
+matplotlib
+python-dotenv
