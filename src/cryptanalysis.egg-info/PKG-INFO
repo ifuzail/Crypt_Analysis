@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: cryptanalysis
+Version: 0.1.0
+Summary: Quranic Cryptanalysis
+Requires-Python: >=3.11
